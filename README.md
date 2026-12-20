@@ -1,8 +1,10 @@
 [![Haz · Python, applied machine learning and JavaScript. Flowith demo comparing logged minutes and weekday forecasts over 28 days.](focus.svg)](https://hazfr21.github.io/flowith/demo.html)
 
-I’m Haz. I build browser tools in **JavaScript** and use **Python** for data analysis, forecasting and automated tests.
+I'm Haz. I build local-first tools for focus tracking, file conversion, and spreadsheet audits. I use **JavaScript** for browser applications and **Python** for data analysis, forecasting, and automated testing.
 
-## [Flowith](https://github.com/hazfr21/flowith) · Study planner
+## Selected projects
+
+### [Flowith](https://github.com/hazfr21/flowith) · Study planner
 
 Flowith combines a study calendar and a focus timer. Its Python package uses session logs to test whether a weekday model can predict tomorrow’s focus time more accurately than a rolling average.
 
@@ -10,7 +12,7 @@ In the 28-day test on synthetic data shown above, the weekday model’s mean abs
 
 [Open Flowith](https://hazfr21.github.io/flowith/) · [Sample report](https://hazfr21.github.io/flowith/demo.html) · [Forecasting code](https://github.com/hazfr21/flowith/blob/main/flowith/forecast.py)
 
-## [Switchfile](https://github.com/hazfr21/switchfile) · File converter
+### [Switchfile](https://github.com/hazfr21/switchfile) · File converter
 
 Switchfile supports **81 conversions** across documents, spreadsheets, images and audio. Its Word-to-PDF preview lets you adjust spacing and picture borders before saving.
 
@@ -18,7 +20,7 @@ I test the web and offline versions by reopening converted files and checking pa
 
 [Open Switchfile](https://hazfr21.github.io/switchfile/) · [PDF tools](https://hazfr21.github.io/switchfile/#tools) · [Output checks](https://github.com/hazfr21/switchfile/blob/main/tests/verify.py)
 
-## [DataMedic](https://github.com/hazfr21/datamedic) · Spreadsheet audits
+### [DataMedic](https://github.com/hazfr21/datamedic) · Spreadsheet audits
 
 DataMedic flags missing values, duplicates, inconsistent formats and outliers in CSV and Excel files. You can inspect each finding and preview edits before exporting a clean copy.
 
