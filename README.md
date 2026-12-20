@@ -1,10 +1,12 @@
-[![Haz · Python, applied machine learning and JavaScript. Flowith demo comparing logged minutes and weekday forecasts over 28 days.](focus.svg)](https://hazfr21.github.io/flowith/demo.html)
+![Pixel-art skyline at dusk with a moving train, twinkling stars and a little cat.](assets/after-hours.svg)
 
 I'm Haz. I build local-first tools for focus tracking, file conversion, and spreadsheet audits. I use **JavaScript** for browser applications and **Python** for data analysis, forecasting, and automated testing.
 
 ## Selected projects
 
 ### [Flowith](https://github.com/hazfr21/flowith) · Study planner
+
+[![Haz · Python, applied machine learning and JavaScript. Flowith demo comparing logged minutes and weekday forecasts over 28 days.](focus.svg)](https://hazfr21.github.io/flowith/demo.html)
 
 Flowith combines a study calendar and a focus timer. Its Python package uses session logs to test whether a weekday model can predict tomorrow’s focus time more accurately than a rolling average.
 
