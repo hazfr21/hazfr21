@@ -1,11 +1,13 @@
-# Hi, I’m @hzrl2101-png 👋
+[![Haz · Python, applied machine learning and JavaScript. Chart of the Flowith demo’s last 28 days.](focus.svg)](https://hazfr21.github.io/flowith/demo.html)
 
-I build small tools for studying and use Python to explore the data they produce.
+I’m Haz. I use Python and JavaScript to build tools that work locally. I’m interested in a practical question about machine learning — **when does a model earn its complexity?**
 
-[![Flowith — Study timer and session statistics](https://raw.githubusercontent.com/hzrl2101-png/flowith/main/flowith.svg)](https://github.com/hzrl2101-png/flowith)
+## [Flowith](https://github.com/hazfr21/flowith) · Focus timer and forecasting
 
-### [Flowith](https://github.com/hzrl2101-png/flowith)
+[Open the timer](https://hazfr21.github.io/flowith/) · [Explore the report](https://hazfr21.github.io/flowith/demo.html) · [Read the model](https://github.com/hazfr21/flowith/blob/main/flowith/forecast.py) · [View tests](https://github.com/hazfr21/flowith/actions/workflows/tests.yml)
 
-**How much do my study sessions vary in length?** Flowith saves completed sessions in the browser and exports them to CSV. The Python script compares daily totals and session lengths. In the sample data, sessions range from 15 to 45 minutes, yet both the mean and median are 25 minutes.
+Flowith keeps study sessions in the browser. Its Python package merges CSV exports, checks for conflicting records and estimates the next day’s focus time.
 
-[Download the timer and sample data](https://github.com/hzrl2101-png/flowith/archive/refs/heads/main.zip) · [Read the Python code](https://github.com/hzrl2101-png/flowith/blob/main/analyze.py) · [See the sample report](https://github.com/hzrl2101-png/flowith#explore-the-numbers)
+The chart above comes from a **synthetic nine-week log** with a weekly pattern. On the final 28 days, the weekday model missed by **18.28 minutes** on average. A rolling seven-day mean missed by **34.08 minutes**. Flowith runs that comparison on each log and uses the simpler method when it ties or wins.
+
+I use AI to help write and review code. The [test suite](https://github.com/hazfr21/flowith/blob/main/test_analyze.py) checks the details that matter here, including whether a forecast ever sees the day it’s supposed to predict.
