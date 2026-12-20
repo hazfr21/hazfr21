@@ -1,21 +1,27 @@
-[![Haz · Python, applied machine learning and JavaScript. Chart of the Flowith demo’s last 28 days.](focus.svg)](https://hazfr21.github.io/flowith/demo.html)
+[![Haz · Python, applied machine learning and JavaScript. Flowith demo comparing logged minutes and weekday forecasts over 28 days.](focus.svg)](https://hazfr21.github.io/flowith/demo.html)
 
-I’m Haz. I use Python and JavaScript to build tools that work locally. I’m interested in a practical question about machine learning — **when does a model earn its complexity?**
+I’m Haz. I build browser tools in **JavaScript** and use **Python** for data analysis, forecasting and automated tests.
 
-## [Flowith](https://github.com/hazfr21/flowith) · Focus timer and forecasting
+## [Flowith](https://github.com/hazfr21/flowith) · Study planner
 
-[Open the timer](https://hazfr21.github.io/flowith/) · [Explore the report](https://hazfr21.github.io/flowith/demo.html) · [Read the model](https://github.com/hazfr21/flowith/blob/main/flowith/forecast.py) · [View tests](https://github.com/hazfr21/flowith/actions/workflows/tests.yml)
+Flowith combines a study calendar and a focus timer. Its Python package uses session logs to test whether a weekday model can predict tomorrow’s focus time more accurately than a rolling average.
 
-Flowith keeps study sessions in the browser. Its Python package merges CSV exports, checks for conflicting records and estimates the next day’s focus time.
+In the 28-day test on synthetic data shown above, the weekday model’s mean absolute error was **18.28 minutes**, compared with **34.08 minutes** for the seven-day average. Flowith uses the simpler forecast when it ties or wins.
 
-The chart above comes from a **synthetic nine-week log** with a weekly pattern. On the final 28 days, the weekday model missed by **18.28 minutes** on average. A rolling seven-day mean missed by **34.08 minutes**. Flowith runs that comparison on each log and uses the simpler method when it ties or wins.
+[Open Flowith](https://hazfr21.github.io/flowith/) · [Sample report](https://hazfr21.github.io/flowith/demo.html) · [Forecasting code](https://github.com/hazfr21/flowith/blob/main/flowith/forecast.py)
 
-The [test suite](https://github.com/hazfr21/flowith/blob/main/test_analyze.py) checks the details that matter here, including whether a forecast ever sees the day it’s supposed to predict.
+## [Switchfile](https://github.com/hazfr21/switchfile) · File converter
 
-## [DataMedic](https://github.com/hazfr21/datamedic) · Spreadsheet quality checks
+Switchfile supports **81 conversions** across documents, spreadsheets, images and audio. Its Word-to-PDF preview lets you adjust spacing and picture borders before saving.
 
-[Try the app](https://hazfr21.github.io/datamedic/) · [See the audit rules](https://github.com/hazfr21/datamedic#how-the-audit-works) · [Compare reports in Python](https://github.com/hazfr21/datamedic/blob/main/tools/compare.py) · [View tests](https://github.com/hazfr21/datamedic/actions/workflows/checks.yml)
+I test the web and offline versions by reopening converted files and checking page order, selectable text and spreadsheet values.
 
-DataMedic checks CSV and Excel files in the browser. Every flagged value has a location and a reason. You can stage edits, inspect a before-and-after preview and download a new CSV.
+[Open Switchfile](https://hazfr21.github.io/switchfile/) · [PDF tools](https://hazfr21.github.io/switchfile/#tools) · [Output checks](https://github.com/hazfr21/switchfile/blob/main/tests/verify.py)
 
-On [180 fictional orders](https://github.com/hazfr21/datamedic/blob/main/examples/store_orders.csv), trimming whitespace and removing six exact duplicates brings **29 findings down to 16**. The four unusual order totals stay in the file for human review. A Python command compares the two reports without needing the original spreadsheet.
+## [DataMedic](https://github.com/hazfr21/datamedic) · Spreadsheet audits
+
+DataMedic flags missing values, duplicates, inconsistent formats and outliers in CSV and Excel files. You can inspect each finding and preview edits before exporting a clean copy.
+
+On a sample of [180 fictional orders](https://github.com/hazfr21/datamedic/blob/main/examples/store_orders.csv), trimming whitespace and removing six duplicates reduced the findings **from 29 to 16**. The four flagged order totals stayed in the file for review.
+
+[Open DataMedic](https://hazfr21.github.io/datamedic/) · [Audit rules](https://github.com/hazfr21/datamedic#how-the-audit-works) · [Report comparison](https://github.com/hazfr21/datamedic/blob/main/tools/compare.py)
