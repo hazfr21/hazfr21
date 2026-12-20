@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="376" viewBox="0 0 400 188" role="img" aria-labelledby="title desc">
+<title id="title">Open Flowith</title>
+<desc id="desc">Study timer showing a 25-minute focus round against the mountain landscape.</desc>
+<defs><clipPath id="frame"><rect width="400" height="188" rx="12"/></clipPath></defs>
+<g clip-path="url(#frame)" font-family="'Segoe UI',Arial,sans-serif">
+
+  <defs>
+    <linearGradient id="sky" x2="0.1" y2="1">
+      <stop stop-color="#afd4ed"/><stop offset=".53" stop-color="#fff0d3"/><stop offset="1" stop-color="#ffb180"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0.25" y2="1">
+      <stop stop-color="#fffdeb"/><stop offset=".55" stop-color="#ffe8be"/><stop offset="1" stop-color="#ffac70"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="188" fill="url(#sky)"/>
+  <path d="m0 132 19-8 21 10 33-5 23 7 32-12 33 9 40-28 29 9 15-6 70 31 85-54v103H0Z" fill="#9b9eb1"/>
+  <path d="m0 116 32 16 18 1 77 23 85-18 60-1 21-14 66 15 41-35v85H0Z" fill="#60869b"/>
+  <path d="m0 154 39-6 63 17 41-7 37-11 36 2 29-12 47 14 49-9 59-24v70H0Z" fill="#365a77"/>
+  <path d="m0 155 65 16 51 2 32-3 31-9 23-1 50-10 38 6 33 1 34-3 43-18v52H0Z" fill="#193955"/>
+  <g color="#152f46" fill="#152f46">
+    <g transform="translate(22 19) scale(.86)">
+      <path d="M7 19a13 13 0 0 1 26 0Q25 22 18 19T7 19" fill="#ee7537"/>
+      <path d="M3 24q8-3 17 0t17 0M8 30q5-2 12 0t12 0" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+    </g>
+    <text x="22" y="87" font-weight="750" font-size="39" letter-spacing="-1.6">Flowith</text>
+    <path d="M168 64 m0 12 12-12m-12 0h12v12" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="24" y="111" font-size="16" font-weight="500">Study planner</text>
+    <path d="M184 28q5-1 8 3 2-5 8-6m-2 16q3-1 6 2 2-4 5-4" stroke="currentColor" fill="none" stroke-width="1.2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(306 93)">
+    <circle r="76" fill="#fff8eb" opacity=".48"/>
+    <circle r="71" fill="url(#sun)" stroke="white" stroke-width="1.6"/>
+    <g stroke="#944a2b" opacity=".64" stroke-linecap="round"><path d="M0-66v5" transform="rotate(0)"/><path d="M0-66v2" transform="rotate(6)"/><path d="M0-66v2" transform="rotate(12)"/><path d="M0-66v2" transform="rotate(18)"/><path d="M0-66v2" transform="rotate(24)"/><path d="M0-66v5" transform="rotate(30)"/><path d="M0-66v2" transform="rotate(36)"/><path d="M0-66v2" transform="rotate(42)"/><path d="M0-66v2" transform="rotate(48)"/><path d="M0-66v2" transform="rotate(54)"/><path d="M0-66v5" transform="rotate(60)"/><path d="M0-66v2" transform="rotate(66)"/><path d="M0-66v2" transform="rotate(72)"/><path d="M0-66v2" transform="rotate(78)"/><path d="M0-66v2" transform="rotate(84)"/><path d="M0-66v5" transform="rotate(90)"/><path d="M0-66v2" transform="rotate(96)"/><path d="M0-66v2" transform="rotate(102)"/><path d="M0-66v2" transform="rotate(108)"/><path d="M0-66v2" transform="rotate(114)"/><path d="M0-66v5" transform="rotate(120)"/><path d="M0-66v2" transform="rotate(126)"/><path d="M0-66v2" transform="rotate(132)"/><path d="M0-66v2" transform="rotate(138)"/><path d="M0-66v2" transform="rotate(144)"/><path d="M0-66v5" transform="rotate(150)"/><path d="M0-66v2" transform="rotate(156)"/><path d="M0-66v2" transform="rotate(162)"/><path d="M0-66v2" transform="rotate(168)"/><path d="M0-66v2" transform="rotate(174)"/><path d="M0-66v5" transform="rotate(180)"/><path d="M0-66v2" transform="rotate(186)"/><path d="M0-66v2" transform="rotate(192)"/><path d="M0-66v2" transform="rotate(198)"/><path d="M0-66v2" transform="rotate(204)"/><path d="M0-66v5" transform="rotate(210)"/><path d="M0-66v2" transform="rotate(216)"/><path d="M0-66v2" transform="rotate(222)"/><path d="M0-66v2" transform="rotate(228)"/><path d="M0-66v2" transform="rotate(234)"/><path d="M0-66v5" transform="rotate(240)"/><path d="M0-66v2" transform="rotate(246)"/><path d="M0-66v2" transform="rotate(252)"/><path d="M0-66v2" transform="rotate(258)"/><path d="M0-66v2" transform="rotate(264)"/><path d="M0-66v5" transform="rotate(270)"/><path d="M0-66v2" transform="rotate(276)"/><path d="M0-66v2" transform="rotate(282)"/><path d="M0-66v2" transform="rotate(288)"/><path d="M0-66v2" transform="rotate(294)"/><path d="M0-66v5" transform="rotate(300)"/><path d="M0-66v2" transform="rotate(306)"/><path d="M0-66v2" transform="rotate(312)"/><path d="M0-66v2" transform="rotate(318)"/><path d="M0-66v2" transform="rotate(324)"/><path d="M0-66v5" transform="rotate(330)"/><path d="M0-66v2" transform="rotate(336)"/><path d="M0-66v2" transform="rotate(342)"/><path d="M0-66v2" transform="rotate(348)"/><path d="M0-66v2" transform="rotate(354)"/></g>
+    <circle cy="-71" r="3.8" fill="#b44c33" stroke="white"/>
+    <g text-anchor="middle" fill="#152f46">
+      <text y="-23" font-size="9" font-weight="700" letter-spacing="2">FOCUS</text>
+      <text y="13" font-weight="600" font-size="38" letter-spacing="-1.6">25:00</text>
+      <path d="M-4 24v12l10-6z"/>
+    </g>
+  </g>
+</g>
+</svg>
