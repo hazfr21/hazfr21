@@ -56,4 +56,3 @@ Try **Trim whitespace** and **Remove duplicates** on the 180 sample orders. Six 
 
 ---
 
-<sub>I use AI to help write and review code. The checks above link to the test runs for each project.</sub>
