@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="28" viewBox="0 0 88 28" role="img" aria-label="Node.js">
+  <title>Node.js</title>
+  <rect x=".5" y=".5" width="87" height="27" rx="7" fill="#202936" stroke="#3c4756"/>
+  <circle cx="14" cy="14" r="4.5" fill="#8dda85"/>
+  <text x="50.5" y="19" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#f5f8fb">Node.js</text>
+</svg>

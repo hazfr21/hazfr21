@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="111" height="28" viewBox="0 0 111 28" role="img" aria-label="Playwright">
+  <title>Playwright</title>
+  <rect x=".5" y=".5" width="110" height="27" rx="7" fill="#202936" stroke="#3c4756"/>
+  <circle cx="14" cy="14" r="4.5" fill="#ff997b"/>
+  <text x="62" y="19" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#f5f8fb">Playwright</text>
+</svg>
