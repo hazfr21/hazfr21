@@ -1,6 +1,16 @@
 <h1 align="center">Hey, I’m Haz 👋</h1>
 
-<p align="center">I code as a hobby and build tools for music, studying, file conversion and data analysis.</p>
+<p align="center"><strong>I code as a hobby and build tools I’d use myself.</strong></p>
+
+<p align="center">
+  I built <a href="https://hazfr21.github.io/sonara/"><strong>Sonara</strong></a> to play my music offline and <a href="https://hazfr21.github.io/flowith/"><strong>Flowith</strong></a> to plan study sessions and track my focus time.<br>
+  <a href="https://hazfr21.github.io/switchfile/"><strong>Switchfile</strong></a> converts files in the browser, and <a href="https://hazfr21.github.io/datamedic/"><strong>DataMedic</strong></a> finds duplicates and missing values in spreadsheets.
+</p>
+
+<p align="center">
+  I use <strong>JavaScript</strong> for everything from audio playback to live PDF previews.<br>
+  With <strong>Python</strong>, I forecast study time and check that file conversions preserve text, page order and cell values.
+</p>
 
 <p align="center">
   <a href="https://github.com/hazfr21/sonara/blob/main/queue.js" title="Playlist and shuffle logic in Sonara"><img src="skills/javascript.svg" alt="JavaScript" height="28"></a>
