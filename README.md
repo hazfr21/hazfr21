@@ -1,6 +1,12 @@
 ![Pixel-art skyline at dusk with a moving train, twinkling stars and a little cat.](assets/after-hours.svg)
 
-I'm Haz. I build local-first tools for focus tracking, file conversion, and spreadsheet audits. I use **JavaScript** for browser applications and **Python** for data analysis, forecasting, and automated testing.
+<h2 align="center">Hey, I’m Haz 👋</h2>
+
+<p align="center">I code as a hobby and build little tools I’d use myself.</p>
+
+I like making apps that run in your browser and keep your data on your device. I build them with **JavaScript** and use **Python** for data analysis and testing.
+
+Lately, I’ve been playing around with a question in [Flowith](https://github.com/hazfr21/flowith), my study timer. *Can it use my past study sessions to guess how long I’ll study tomorrow?*
 
 ## Selected projects
 
