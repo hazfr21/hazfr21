@@ -1,12 +1,15 @@
-![Pixel-art skyline at dusk with a moving train, twinkling stars and a little cat.](assets/after-hours.svg)
-
 <h2 align="center">Hey, I’m Haz 👋</h2>
 
 <p align="center">I code as a hobby and build little tools I’d use myself.</p>
 
 I like making apps that run in your browser and keep your data on your device. I build them with **JavaScript** and use **Python** for data analysis and testing.
 
-Lately, I’ve been playing around with a question in [Flowith](https://github.com/hazfr21/flowith), my study timer. *Can it use my past study sessions to guess how long I’ll study tomorrow?*
+## What I’m working on
+
+- [**Sonara**](https://github.com/hazfr21/sonara) — Building an offline music player that reads album covers straight from your audio files. [Try it in your browser](https://hazfr21.github.io/sonara/).
+- [**Flowith**](https://github.com/hazfr21/flowith) — Testing whether my study timer can use past sessions to predict how long I’ll study tomorrow.
+- [**Switchfile**](https://github.com/hazfr21/switchfile) — Fine-tuning spacing and image borders so Word documents look right when converted to PDF.
+- [**DataMedic**](https://github.com/hazfr21/datamedic) — Making it easier to preview spreadsheet changes before applying them.
 
 ## Selected projects
 
