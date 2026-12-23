@@ -1,4 +1,4 @@
-<h1 align="center">Hey, I’m Haz 👋</h1>
+<h1 align="center">Sup, I’m Haz 👋</h1>
 
 <p align="center"><strong>I code as a hobby and build tools I’d use myself.</strong></p>
 
